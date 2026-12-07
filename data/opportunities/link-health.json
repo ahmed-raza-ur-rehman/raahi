@@ -1,1179 +1,1177 @@
 {
- "checkedAt": "2026-11-30T14:24:36.145Z",
+ "checkedAt": "2026-12-07T14:12:09.287Z",
  "results": {
   "scholarshiptab": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:25.189Z"
+   "checkedAt": "2026-12-07T14:10:54.327Z"
   },
   "commonwealth-uk": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:25.462Z"
+   "checkedAt": "2026-12-07T14:10:54.860Z"
   },
   "opportunitydesk": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:25.218Z"
+   "checkedAt": "2026-12-07T14:10:54.355Z"
   },
   "usefp-fulbright": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:25.778Z"
+   "checkedAt": "2026-12-07T14:10:55.076Z"
   },
   "daad": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:25.817Z"
-  },
-  "study-in-germany": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:26.001Z"
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:10:55.184Z"
   },
   "erasmus-plus": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:26.819Z"
+   "checkedAt": "2026-12-07T14:10:55.772Z"
+  },
+  "study-in-germany": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:10:55.473Z"
   },
   "scholars4dev": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:25.217Z"
+   "checkedAt": "2026-12-07T14:10:54.354Z"
   },
   "turkiye-burslari": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:27.679Z"
-  },
-  "stipendium-hungaricum": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:28.320Z"
-  },
-  "gks-korea": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "finalUrl": "https://www.studyinkorea.go.kr/ko/main.do;jsessionid=oaHJGQ9jIns2XWum_QTxGjK-mnjU2_AbbAf7HFR4.studyinkorea20",
-   "checkedAt": "2026-11-30T14:23:27.035Z"
-  },
-  "chevening": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:25.220Z"
+   "checkedAt": "2026-12-07T14:10:57.147Z"
   },
   "campus-china": {
    "ok": false,
    "status": 412,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:27.304Z"
+   "checkedAt": "2026-12-07T14:10:56.122Z"
   },
-  "mext-japan": {
+  "gks-korea": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:28.870Z"
+   "finalUrl": "https://www.studyinkorea.go.kr/ko/main.do;jsessionid=jMSn-KuY9ZOO_vvKrolXpZ_Ms98mxa8Y9RyNGGJ0.studyinkorea10",
+   "checkedAt": "2026-12-07T14:10:55.923Z"
+  },
+  "stipendium-hungaricum": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:10:57.806Z"
   },
   "nz-scholarships": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:29.868Z"
+   "checkedAt": "2026-12-07T14:10:58.368Z"
   },
-  "eiffel-france": {
+  "mext-japan": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:30.177Z"
+   "checkedAt": "2026-12-07T14:10:57.862Z"
   },
   "swedish-institute": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:30.095Z"
+   "checkedAt": "2026-12-07T14:10:59.067Z"
+  },
+  "eiffel-france": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:10:59.089Z"
   },
   "holland-scholarship": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:30.473Z"
+   "checkedAt": "2026-12-07T14:10:59.469Z"
   },
   "rhodes": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:30.822Z"
+   "checkedAt": "2026-12-07T14:10:59.934Z"
   },
   "schwarzman": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:30.983Z"
-  },
-  "world-bank-scholarships": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:31.180Z"
-  },
-  "knight-hennessy": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:31.140Z"
+   "checkedAt": "2026-12-07T14:11:00.518Z"
   },
   "gates-cambridge": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:30.857Z"
+   "checkedAt": "2026-12-07T14:11:00.019Z"
+  },
+  "world-bank-scholarships": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:00.791Z"
+  },
+  "knight-hennessy": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:00.788Z"
+  },
+  "isdb-scholarships": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:00.880Z"
   },
   "educationusa": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:31.400Z"
+   "checkedAt": "2026-12-07T14:11:01.509Z"
   },
   "aga-khan-foundation": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://the.akdn/en/home",
-   "checkedAt": "2026-11-30T14:23:31.277Z"
+   "checkedAt": "2026-12-07T14:11:01.121Z"
   },
   "british-council-pk": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:31.822Z"
-  },
-  "isdb-scholarships": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:31.268Z"
+   "checkedAt": "2026-12-07T14:11:01.584Z"
   },
   "scholarshipportal": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
    "finalUrl": "https://www.mastersportal.com/scholarships/",
-   "checkedAt": "2026-11-30T14:23:32.064Z"
+   "checkedAt": "2026-12-07T14:11:01.714Z"
+  },
+  "chevening": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:10:54.357Z"
   },
   "hec-scholarship-portal": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://scholarship.hec.gov.pk/",
-   "checkedAt": "2026-11-30T14:23:32.134Z"
+   "checkedAt": "2026-12-07T14:11:01.755Z"
   },
   "hec": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://www.hec.gov.pk/english/Pages/default.aspx",
-   "checkedAt": "2026-11-30T14:23:32.147Z"
-  },
-  "sef-sindh": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:33.634Z"
+   "checkedAt": "2026-12-07T14:11:02.003Z"
   },
   "lums-nop": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:34.627Z"
-  },
-  "akhuwat": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:35.864Z"
+   "checkedAt": "2026-12-07T14:11:04.730Z"
   },
   "opf": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:35.068Z"
+   "checkedAt": "2026-12-07T14:11:05.479Z"
   },
-  "pbm": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:36.572Z"
+  "akhuwat": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:07.761Z"
   },
   "pm-youth-programme": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:36.137Z"
+   "checkedAt": "2026-12-07T14:11:08.036Z"
+  },
+  "pbm": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:09.170Z"
   },
   "njp": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:37.107Z"
+   "checkedAt": "2026-12-07T14:11:09.764Z"
   },
-  "rozee": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:37.636Z"
+  "sef-sindh": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:04.049Z"
+  },
+  "peef": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:02.488Z"
   },
   "mustakbil": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:38.436Z"
+   "checkedAt": "2026-12-07T14:11:12.840Z"
+  },
+  "australia-awards": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:10:58.203Z"
+  },
+  "indeed-pk": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:13.202Z"
+  },
+  "linkedin-jobs": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:13.307Z"
   },
   "brightspyre": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://resume.brightspyre.com/",
-   "checkedAt": "2026-11-30T14:23:39.234Z"
-  },
-  "indeed-pk": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:40.300Z"
-  },
-  "linkedin-jobs": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:40.397Z"
-  },
-  "peef": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:32.647Z"
+   "checkedAt": "2026-12-07T14:11:12.973Z"
   },
   "join-paf": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:42.705Z"
+   "checkedAt": "2026-12-07T14:11:14.008Z"
   },
   "join-navy": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:43.246Z"
+   "checkedAt": "2026-12-07T14:11:14.643Z"
   },
   "fpsc": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:43.414Z"
+   "checkedAt": "2026-12-07T14:11:14.742Z"
   },
-  "australia-awards": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:29.330Z"
+  "rozee": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:10.681Z"
   },
   "kppsc": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:44.332Z"
+   "checkedAt": "2026-12-07T14:11:17.891Z"
   },
   "spsc": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:45.028Z"
+   "checkedAt": "2026-12-07T14:11:18.567Z"
   },
   "nastp": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:37.204Z"
+   "checkedAt": "2026-12-07T14:11:10.351Z"
   },
   "bpsc": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://bpsc.gob.pk/BPSC/home",
-   "checkedAt": "2026-11-30T14:23:45.590Z"
+   "checkedAt": "2026-12-07T14:11:19.144Z"
   },
   "nts": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:47.489Z"
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:20.836Z"
   },
   "pts": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:47.654Z"
-  },
-  "etea": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:48.651Z"
-  },
-  "ots": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:49.466Z"
-  },
-  "remotive": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:49.690Z"
-  },
-  "jobicy": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:49.979Z"
-  },
-  "arbeitnow": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:50.118Z"
+   "checkedAt": "2026-12-07T14:11:22.429Z"
   },
   "join-pak-army": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:40.591Z"
+   "checkedAt": "2026-12-07T14:11:13.453Z"
   },
-  "remoteok": {
+  "ots": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:50.702Z"
+   "checkedAt": "2026-12-07T14:11:23.832Z"
   },
-  "himalayas": {
+  "etea": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:50.870Z"
+   "checkedAt": "2026-12-07T14:11:23.472Z"
   },
-  "upwork": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:50.986Z"
+  "jobicy": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:24.292Z"
   },
-  "fiverr": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:51.206Z"
+  "arbeitnow": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:24.373Z"
   },
   "weworkremotely": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:50.493Z"
+   "checkedAt": "2026-12-07T14:11:24.789Z"
+  },
+  "remoteok": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:25.672Z"
+  },
+  "ppsc": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:15.602Z"
+  },
+  "himalayas": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:25.778Z"
+  },
+  "upwork": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:25.829Z"
+  },
+  "fiverr": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:25.893Z"
   },
   "un-careers": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:51.552Z"
-  },
-  "reliefweb-jobs": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:51.806Z"
+   "checkedAt": "2026-12-07T14:11:26.117Z"
   },
   "freelancer": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:51.547Z"
+   "checkedAt": "2026-12-07T14:11:25.926Z"
+  },
+  "reliefweb-jobs": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:26.392Z"
   },
   "idealist": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://www.idealist.org/en",
-   "checkedAt": "2026-11-30T14:23:52.121Z"
+   "checkedAt": "2026-12-07T14:11:26.495Z"
   },
-  "unjobs": {
+  "remotive": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:51.963Z"
+   "checkedAt": "2026-12-07T14:11:24.031Z"
+  },
+  "jobbank-canada": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:27.058Z"
   },
   "eures": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://eures.europa.eu/select-language?destination=/node/1137",
-   "checkedAt": "2026-11-30T14:23:52.222Z"
+   "checkedAt": "2026-12-07T14:11:26.768Z"
   },
-  "make-it-in-germany": {
+  "unjobs": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:52.989Z"
+   "checkedAt": "2026-12-07T14:11:26.486Z"
+  },
+  "bayt": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:27.596Z"
   },
   "uk-skilled-worker": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:53.533Z"
+   "checkedAt": "2026-12-07T14:11:27.482Z"
   },
-  "jobbank-canada": {
+  "make-it-in-germany": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "finalUrl": "https://www.jobbank.gc.ca/home",
-   "checkedAt": "2026-11-30T14:23:52.875Z"
+   "checkedAt": "2026-12-07T14:11:27.419Z"
   },
   "gulftalent": {
    "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:53.928Z"
-  },
-  "bayt": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:23:53.779Z"
+   "status": 503,
+   "verdict": "broken",
+   "checkedAt": "2026-12-07T14:11:27.691Z"
   },
   "beoe": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:54.242Z"
-  },
-  "ppsc": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:44.212Z"
+   "checkedAt": "2026-12-07T14:11:27.820Z"
   },
   "beoe-oep-list": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:55.242Z"
+   "checkedAt": "2026-12-07T14:11:28.820Z"
   },
   "beoe-complaints": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:56.242Z"
+   "checkedAt": "2026-12-07T14:11:29.821Z"
   },
   "beoe-blacklist": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:57.241Z"
+   "checkedAt": "2026-12-07T14:11:30.820Z"
   },
   "ajkpsc": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:47.203Z"
+   "checkedAt": "2026-12-07T14:11:20.834Z"
   },
   "beoe-eprotector": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:58.243Z"
+   "checkedAt": "2026-12-07T14:11:31.819Z"
   },
   "beoe-guidelines": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:23:59.242Z"
+   "checkedAt": "2026-12-07T14:11:32.819Z"
   },
   "beoe-fees": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:00.242Z"
+   "checkedAt": "2026-12-07T14:11:33.820Z"
   },
   "beoe-pe-offices": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:01.241Z"
+   "checkedAt": "2026-12-07T14:11:34.819Z"
   },
   "oec": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:00.358Z"
+   "checkedAt": "2026-12-07T14:11:33.901Z"
   },
   "beoe-foreign-jobs": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:02.241Z"
+   "checkedAt": "2026-12-07T14:11:35.820Z"
   },
   "oec-eps": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:01.823Z"
+   "checkedAt": "2026-12-07T14:11:35.356Z"
   },
   "oec-jobs": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://jobs.oec.gov.pk/login",
-   "checkedAt": "2026-11-30T14:24:01.356Z"
+   "checkedAt": "2026-12-07T14:11:34.912Z"
   },
   "qiwa-saudi": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:03.007Z"
+   "checkedAt": "2026-12-07T14:11:36.737Z"
   },
-  "naukrigulf": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:23:54.239Z"
+  "mohre-uae": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "finalUrl": "https://www.mohre.gov.ae/ar/home",
+   "checkedAt": "2026-12-07T14:11:36.858Z"
   },
   "saudi-visa": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:09.241Z"
+   "checkedAt": "2026-12-07T14:11:39.595Z"
+  },
+  "naukrigulf": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:27.699Z"
   },
   "icp-uae": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:10.235Z"
-  },
-  "fia": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:11.206Z"
+   "checkedAt": "2026-12-07T14:11:40.891Z"
   },
   "gsoc": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:11.735Z"
+   "checkedAt": "2026-12-07T14:11:43.213Z"
   },
-  "outreachy": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:11.846Z"
+  "fia": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:42.699Z"
   },
   "mlh-fellowship": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:12.207Z"
+   "checkedAt": "2026-12-07T14:11:43.295Z"
   },
-  "oec-softskills": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:02.357Z"
+  "outreachy": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:43.289Z"
   },
   "simplify-internships": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:12.680Z"
-  },
-  "pitb": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:12.623Z"
+   "checkedAt": "2026-12-07T14:11:43.699Z"
   },
   "devpost": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:13.295Z"
+   "checkedAt": "2026-12-07T14:11:44.119Z"
   },
-  "kaggle-competitions": {
+  "pitb": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:13.440Z"
-  },
-  "mlh": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:13.780Z"
-  },
-  "leetcode-contests": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:13.895Z"
+   "checkedAt": "2026-12-07T14:11:43.495Z"
   },
   "codeforces": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:13.438Z"
+   "checkedAt": "2026-12-07T14:11:44.206Z"
   },
-  "mohre-uae": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:03.812Z"
+  "mlh": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:44.742Z"
+  },
+  "kaggle-competitions": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:44.592Z"
   },
   "codechef": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.064Z"
+   "checkedAt": "2026-12-07T14:11:44.834Z"
+  },
+  "leetcode-contests": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:44.828Z"
   },
   "hult-prize": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.178Z"
-  },
-  "edx": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.204Z"
-  },
-  "harvard-online-free": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.418Z"
-  },
-  "mol-qatar": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:04.336Z"
-  },
-  "harvard-cs50": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "finalUrl": "https://www.edx.org/cs50",
-   "checkedAt": "2026-11-30T14:24:14.385Z"
-  },
-  "mit-ocw": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.677Z"
-  },
-  "khan-academy": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.840Z"
-  },
-  "coursera": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.616Z"
+   "checkedAt": "2026-12-07T14:11:44.946Z"
   },
   "imagine-cup": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://imaginecup.microsoft.com/en-us/Home/0",
-   "checkedAt": "2026-11-30T14:24:14.073Z"
+   "checkedAt": "2026-12-07T14:11:44.936Z"
   },
-  "stanford-online": {
-   "ok": true,
-   "status": 202,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.725Z"
-  },
-  "microsoft-learn": {
+  "harvard-cs50": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.988Z"
+   "finalUrl": "https://www.edx.org/cs50",
+   "checkedAt": "2026-12-07T14:11:45.553Z"
   },
-  "freecodecamp": {
+  "edx": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.941Z"
+   "checkedAt": "2026-12-07T14:11:45.308Z"
+  },
+  "oec-softskills": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:35.908Z"
+  },
+  "harvard-online-free": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:46.175Z"
+  },
+  "mit-ocw": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:46.310Z"
+  },
+  "khan-academy": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:46.468Z"
+  },
+  "coursera": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:46.293Z"
   },
   "google-career-certs": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.961Z"
+   "checkedAt": "2026-12-07T14:11:46.619Z"
   },
-  "ibm-skillsbuild": {
+  "freecodecamp": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:14.993Z"
+   "checkedAt": "2026-12-07T14:11:46.616Z"
+  },
+  "microsoft-learn": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:46.740Z"
   },
   "cisco-netacad": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.083Z"
+   "checkedAt": "2026-12-07T14:11:46.908Z"
   },
-  "fast-ai": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.214Z"
+  "stanford-online": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:46.371Z"
   },
   "aws-skill-builder": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.128Z"
+   "checkedAt": "2026-12-07T14:11:46.987Z"
   },
-  "odin-project": {
+  "ibm-skillsbuild": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.262Z"
+   "checkedAt": "2026-12-07T14:11:46.876Z"
+  },
+  "fast-ai": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:47.077Z"
   },
   "kaggle-learn": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.185Z"
+   "checkedAt": "2026-12-07T14:11:47.035Z"
+  },
+  "odin-project": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:47.113Z"
   },
   "openlearn": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:15.329Z"
-  },
-  "futurelearn": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:15.475Z"
-  },
-  "saylor": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.576Z"
+   "checkedAt": "2026-12-07T14:11:47.242Z"
   },
   "alison": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.301Z"
-  },
-  "hubspot-academy": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.688Z"
-  },
-  "hec-digital-library": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:15.948Z"
-  },
-  "vu-pk": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:15.754Z"
-  },
-  "aiou": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.941Z"
+   "checkedAt": "2026-12-07T14:11:47.149Z"
   },
   "class-central": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:15.539Z"
+   "checkedAt": "2026-12-07T14:11:47.363Z"
+  },
+  "saylor": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:47.460Z"
+  },
+  "hubspot-academy": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:47.604Z"
+  },
+  "futurelearn": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:47.263Z"
+  },
+  "mol-qatar": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:37.881Z"
+  },
+  "aiou": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:47.820Z"
+  },
+  "hec-digital-library": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:48.185Z"
+  },
+  "vu-pk": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:47.744Z"
   },
   "digiskills": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:16.635Z"
+   "checkedAt": "2026-12-07T14:11:48.307Z"
   },
   "piaic": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:17.720Z"
+   "checkedAt": "2026-12-07T14:11:50.504Z"
   },
   "pseb": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://techdestination.com/",
-   "checkedAt": "2026-11-30T14:24:16.995Z"
+   "checkedAt": "2026-12-07T14:11:49.711Z"
   },
   "banoqabil": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:18.327Z"
-  },
-  "real-discount": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:18.430Z"
-  },
-  "udemy-free": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:18.862Z"
+   "checkedAt": "2026-12-07T14:11:51.042Z"
   },
   "psdf": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://psdf.org.pk/",
-   "checkedAt": "2026-11-30T14:24:17.869Z"
+   "checkedAt": "2026-12-07T14:11:50.724Z"
+  },
+  "udemy-free": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:51.487Z"
+  },
+  "real-discount": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:51.328Z"
   },
   "discudemy": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:19.061Z"
-  },
-  "udemyfreebies": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:19.441Z"
+   "checkedAt": "2026-12-07T14:11:51.595Z"
   },
   "techtanic-duce": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:19.497Z"
+   "checkedAt": "2026-12-07T14:11:52.008Z"
   },
   "neuroprep": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:19.886Z"
+   "checkedAt": "2026-12-07T14:11:52.483Z"
   },
-  "cognitive-fitness": {
+  "udemyfreebies": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:20.154Z"
+   "checkedAt": "2026-12-07T14:11:51.652Z"
   },
   "mdcat-prepmaster": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:19.994Z"
+   "checkedAt": "2026-12-07T14:11:52.726Z"
+  },
+  "navttc": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:49.054Z"
   },
   "ielts": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:20.330Z"
+   "checkedAt": "2026-12-07T14:11:52.987Z"
+  },
+  "cognitive-fitness": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:52.909Z"
+  },
+  "toefl": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:53.074Z"
   },
   "british-council-ielts": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:20.343Z"
-  },
-  "toefl": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "finalUrl": "https://www.toefl.org/?from=/toefl.html&",
-   "checkedAt": "2026-11-30T14:24:20.451Z"
-  },
-  "duolingo-english-test": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:20.764Z"
+   "checkedAt": "2026-12-07T14:11:53.008Z"
   },
   "khan-sat": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:21.081Z"
+   "checkedAt": "2026-12-07T14:11:53.495Z"
+  },
+  "duolingo-english-test": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:53.314Z"
+  },
+  "pmdc": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:53.533Z"
   },
   "ignite": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://ignite.org.pk/",
-   "checkedAt": "2026-11-30T14:24:17.473Z"
+   "checkedAt": "2026-12-07T14:11:50.007Z"
   },
-  "pmdc": {
+  "gre": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:21.101Z"
-  },
-  "gre": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "finalUrl": "https://www.gre.org/?from=/gre.html&",
-   "checkedAt": "2026-11-30T14:24:21.452Z"
-  },
-  "euraxess": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:21.624Z"
+   "checkedAt": "2026-12-07T14:11:54.073Z"
   },
   "findaphd": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:21.701Z"
+   "checkedAt": "2026-12-07T14:11:54.126Z"
   },
   "academic-positions": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:21.879Z"
+   "checkedAt": "2026-12-07T14:11:54.133Z"
+  },
+  "euraxess": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:54.114Z"
   },
   "mastersportal": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:21.915Z"
+   "checkedAt": "2026-12-07T14:11:54.268Z"
   },
   "jobs-ac-uk": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:21.597Z"
+   "checkedAt": "2026-12-07T14:11:53.656Z"
   },
   "bachelorsportal": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:22.040Z"
+   "checkedAt": "2026-12-07T14:11:54.281Z"
   },
   "phdportal": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:22.072Z"
-  },
-  "fundsforngos": {
-   "ok": false,
-   "status": 403,
-   "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:22.078Z"
+   "checkedAt": "2026-12-07T14:11:54.325Z"
   },
   "google-for-startups": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:22.289Z"
+   "checkedAt": "2026-12-07T14:11:54.433Z"
   },
   "y-combinator": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:22.268Z"
+   "checkedAt": "2026-12-07T14:11:54.342Z"
+  },
+  "fundsforngos": {
+   "ok": false,
+   "status": 403,
+   "verdict": "blocked",
+   "checkedAt": "2026-12-07T14:11:54.335Z"
   },
   "undp-pakistan": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:22.367Z"
-  },
-  "ibcc": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:22.535Z"
-  },
-  "navttc": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:16.860Z"
+   "checkedAt": "2026-12-07T14:11:54.475Z"
   },
   "hec-attestation": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:22.506Z"
+   "checkedAt": "2026-12-07T14:11:54.544Z"
   },
-  "nadra-docs": {
+  "ibcc": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:23.291Z"
-  },
-  "wes": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:23.795Z"
+   "checkedAt": "2026-12-07T14:11:54.719Z"
   },
   "mofa-attestation": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:23.117Z"
+   "checkedAt": "2026-12-07T14:11:54.736Z"
+  },
+  "wes": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:56.164Z"
+  },
+  "nadra-docs": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "checkedAt": "2026-12-07T14:11:55.544Z"
   },
   "nastp-hr": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
-   "checkedAt": "2026-11-30T14:24:24.428Z"
+   "checkedAt": "2026-12-07T14:11:57.255Z"
   },
   "apostille-mofa": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:24.597Z"
+   "checkedAt": "2026-12-07T14:11:57.462Z"
   },
   "nr3c": {
    "ok": false,
    "status": 403,
    "verdict": "blocked",
    "finalUrl": "https://www.nccia.gov.pk/",
-   "checkedAt": "2026-11-30T14:24:25.386Z"
+   "checkedAt": "2026-12-07T14:11:58.515Z"
   },
   "plan9": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:22.355Z"
+   "checkedAt": "2026-12-07T14:11:54.440Z"
   },
   "ntslogin": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:32.651Z"
+   "checkedAt": "2026-12-07T14:12:04.792Z"
   },
   "schoolsti": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:32.803Z"
-  },
-  "dgip": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:23.361Z"
+   "checkedAt": "2026-12-07T14:12:05.160Z"
   },
   "mauqapakistan": {
    "ok": true,
    "status": 204,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:33.127Z"
+   "checkedAt": "2026-12-07T14:12:05.441Z"
   },
   "pakistanjobsbank": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:33.649Z"
+   "checkedAt": "2026-12-07T14:12:05.878Z"
+  },
+  "dgip": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:55.876Z"
   },
   "gopunjab": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:33.660Z"
+   "checkedAt": "2026-12-07T14:12:06.019Z"
   },
   "jobscompk": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:33.951Z"
-  },
-  "jobs-punjab": {
-   "ok": false,
-   "status": 0,
-   "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:23.901Z"
+   "checkedAt": "2026-12-07T14:12:06.298Z"
   },
   "workingnomads": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:34.044Z"
+   "checkedAt": "2026-12-07T14:12:06.372Z"
+  },
+  "jobs-punjab": {
+   "ok": false,
+   "status": 0,
+   "verdict": "unreachable",
+   "checkedAt": "2026-12-07T14:11:56.406Z"
   },
   "jobshah": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:33.811Z"
-  },
-  "opportunitiesforyouth": {
-   "ok": true,
-   "status": 200,
-   "verdict": "ok",
-   "finalUrl": "https://opportunitiesforyouth.org/",
-   "checkedAt": "2026-11-30T14:24:34.461Z"
+   "checkedAt": "2026-12-07T14:12:06.290Z"
   },
   "scholarshiproar": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://scholarshiproar.com/",
-   "checkedAt": "2026-11-30T14:24:34.211Z"
+   "checkedAt": "2026-12-07T14:12:06.790Z"
+  },
+  "opportunitiesforyouth": {
+   "ok": true,
+   "status": 200,
+   "verdict": "ok",
+   "finalUrl": "https://opportunitiesforyouth.org/",
+   "checkedAt": "2026-12-07T14:12:07.047Z"
   },
   "opportunitiescorners": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
    "finalUrl": "https://opportunitiescorners.com/",
-   "checkedAt": "2026-11-30T14:24:34.148Z"
+   "checkedAt": "2026-12-07T14:12:06.466Z"
   },
   "ctftime": {
    "ok": true,
    "status": 200,
    "verdict": "ok",
-   "checkedAt": "2026-11-30T14:24:34.762Z"
+   "checkedAt": "2026-12-07T14:12:07.139Z"
   },
   "ehsaas-hec": {
    "ok": false,
    "status": 0,
    "verdict": "unreachable",
-   "checkedAt": "2026-11-30T14:24:25.702Z"
+   "checkedAt": "2026-12-07T14:11:59.235Z"
   }
  }
 }
